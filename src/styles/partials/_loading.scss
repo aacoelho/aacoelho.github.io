@@ -6,7 +6,7 @@
   z-index: 5;
   top: 0;
   left: 0;
-  @include centerer_flexbox;
+  @include flex-center;
   display: flex;
   cursor: url("/assets/cursor_default.png"), auto;
 

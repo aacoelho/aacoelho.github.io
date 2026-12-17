@@ -8,21 +8,21 @@ $f_medium: 500;
 $f_bold: 700;
 
 /* TEXT STYLES */
-@mixin f_display{
+@mixin text-display{
   font-family: 'Sporting Grotesque_Bold', 'Spectral', serif;
   line-height: 1.3;
   text-align: left;
   font-weight: $f_bold;
 }
 
-@mixin f_text ($f_weight: $f_regular){
+@mixin text-body ($f_weight: $f_regular){
   font-family: 'Roboto Mono', monospace;
   line-height: 1.4;
   text-align: left;
   font-weight: $f_weight;
 }
 
-@mixin f_link{
+@mixin text-link{
   font-family: 'Roboto Mono', monospace;
   line-height: 1.4;
   text-align: left;
@@ -30,7 +30,7 @@ $f_bold: 700;
   color: $c_link;
   text-decoration: underline !important;
 
-  @include f_link_animation;
+  @include hover-skew;
 }
 
 @include breakpoint($b_initial){
@@ -68,49 +68,49 @@ $f_bold: 700;
   }
 
   .text--display-xl{
-    @include f_display;
+    @include text-display;
     font-size: 3.5rem; //80px
     color: $c_text_highlight;
   }
 
   .text--display-l{
-    @include f_display;
+    @include text-display;
     font-size: 1.375rem; //22px
     color: $c_text_dark;
   }
 
   // Link inside a large display heading (was .f_displaySection-link)
   .text--display-l.text--link{
-    @include f_link;
+    @include text-link;
     font-size: 1.5rem; //24px
   }
 
   .text--display-m{
-    @include f_display;
+    @include text-display;
     font-size: 1rem; //16px
     color: $c_text_dark;
   }
 
   .text--display-s{
-    @include f_display;
+    @include text-display;
     font-size: 0.875rem; //14px
     color: $c_text_highlight;
   }
 
   .text--xl{
-    @include f_text ($f_medium);
+    @include text-body ($f_medium);
     font-size: 1.125rem; //18px
     color: $c_text_dark;
   }
 
   .text--l{
-    @include f_text;
+    @include text-body;
     font-size: 1rem; //16px
     color: $c_text_dark;
   }
 
   .text--m{
-    @include f_text;
+    @include text-body;
     font-size: 1rem; //16px
     color: $c_text_dark;
   }
@@ -118,22 +118,22 @@ $f_bold: 700;
   // Inline link style (was .f_textBig-link / .f_textNormal-link).
   // Must come after .text--l and .text--m so it wins when combined with them.
   .text--link{
-    @include f_link;
+    @include text-link;
   }
 
   .text--s{
-    @include f_text;
+    @include text-body;
     font-size: 0.75rem; //12px
     color: $c_text_dark;
   }
 
   .text--nav{
-    @include f_text;
+    @include text-body;
     font-size: 0.75rem; //12px
     text-transform: uppercase;
     letter-spacing: 1px;
     color: $c_nav_text;
-    @include f_link_animation;
+    @include hover-skew;
   }
 
   .nav__link--active{
