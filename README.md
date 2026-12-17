@@ -63,7 +63,7 @@ The build fails with a clear message if a field is missing or has the wrong type
 
 ## Deployment
 
-Pushing to `master` deploys the site. The [GitHub Actions workflow](.github/workflows/deploy.yml) builds it with Astro and publishes it to GitHub Pages.
+Pushing to `main` deploys the site. The [GitHub Actions workflow](.github/workflows/deploy.yml) builds it with Astro and publishes it to GitHub Pages.
 
 - In the repo, **Settings → Pages → Source** must be set to **GitHub Actions**.
 - Custom domain: `angelacoelho.com` (DNS at GoDaddy, pointing to GitHub Pages; the domain is verified on the GitHub account).
