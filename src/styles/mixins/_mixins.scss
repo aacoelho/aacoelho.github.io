@@ -1,4 +1,4 @@
-@mixin centerer_flexbox($horizontal: true, $vertical: true){
+@mixin flex-center($horizontal: true, $vertical: true){
   display: flex;
   flex-direction: column;
 
@@ -18,7 +18,7 @@
   }
 }
 
-@mixin f_link_animation ($shadow: $e_shadow_hover){
+@mixin hover-skew ($shadow: $e_shadow_hover){
   transition: $a_fast_transition;
   display: inline-block;
 
@@ -32,7 +32,7 @@
 
 }
 
-@mixin work_animation{
+@mixin work-item-hover{
   transition: $a_fast_transition;
   display: inline-block;
 

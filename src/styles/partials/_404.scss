@@ -34,7 +34,7 @@
 
       &__link {
         color: $c_text_light;
-        @include f_link_animation($e_shadow_404);
+        @include hover-skew($e_shadow_404);
       }
     }
 

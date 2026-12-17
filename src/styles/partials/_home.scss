@@ -58,7 +58,7 @@
 
       .work-item {
 
-        @include work_animation;
+        @include work-item-hover;
 
         &__title {
           margin-top: calc(#{$d_scale_s}/2);

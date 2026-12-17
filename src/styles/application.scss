@@ -27,19 +27,18 @@ BREAKPOINTS
 @import 'base/variables';
 
 //mixins
-@import 'mixins/small_mixins';
+@import 'mixins/mixins';
 
-//styleguide
-@import 'base/fonts';
-@import 'base/styleguide';
-@import 'base/navigation';
+//global styles, typography and shared blocks
+@import 'base/typography';
+@import 'base/global';
+@import 'base/nav';
 @import 'base/footer';
-@import 'base/shame';
 
-//partials
+//blocks and pages
 @import 'partials/home';
-@import 'partials/list_item';
-@import 'partials/more_info';
+@import 'partials/section-list';
+@import 'partials/more-info';
 @import 'partials/loading';
 @import 'partials/404';
-@import 'partials/effects';
+@import 'partials/skew-effect';
