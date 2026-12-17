@@ -10,32 +10,29 @@
     }
   }
 
-  .container-404 {
+  .container--404 {
     height: 100%;
 
-    .landingSection {
+    .landing-section {
       margin-bottom: 0px;
       max-height: none;
       height: 100%;
 
-      &_top {
-
-        &_title {
-          color: $c_text_light;
-        }
+      &__title {
+        color: $c_text_light;
       }
 
-      &_slogan {
+      &__slogan {
         color: $c_text_light;
         width: 100%;
       }
 
-      &_corner {
+      &__corner {
         margin-top: calc(2 * #{$d_scale_s});
         margin-left: 0px;
       }
 
-      &_link {
+      &__link {
         color: $c_text_light;
         @include f_link_animation($e_shadow_404);
       }
@@ -46,14 +43,14 @@
 
 @include breakpoint($b_small_medium) {
 
-  .container-404 {
-    .landingSection {
+  .container--404 {
+    .landing-section {
 
-      &_slogan {
+      &__slogan {
         width: auto;
       }
 
-      &_corner {
+      &__corner {
         margin-top: 0px;
         margin-left: auto;
       }

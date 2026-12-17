@@ -1,32 +1,32 @@
 //Skew Effect Variables
-const section = $(".skewEffect");
+const section = $(".skew-effect");
 let currentPixel = $(window).scrollTop();
 const range = 5;
 
 $(document).ready(function () {
   //Arrows
-  $(".landingSection_corner .arrowSvg").on("click", function () {
-    goTo(".selectedWorks");
+  $(".landing-section__corner .arrow").on("click", function () {
+    goTo(".selected-works");
   });
 
-  $(".footer_arrow .arrowSvg").on("click", function () {
+  $(".footer__arrow .arrow").on("click", function () {
     goTo("body");
   });
 
   //Transition Out - Loading
-  $(".link_transition").click(function (e) {
+  $(".js-transition-link").click(function (e) {
     e.preventDefault();
     newLocation = this.href;
 
-    $("body").addClass("noScroll");
-    $(".main").addClass("fade-out");
-    $(".loading_text").css("opacity", "0");
+    $("body").addClass("body--no-scroll");
+    $(".main").addClass("main--fade-out");
+    $(".loading__text").css("opacity", "0");
     $(".loading")
-      .removeClass("loading-hidden")
-      .removeClass("loading-out")
-      .addClass("loading-in");
+      .removeClass("loading--hidden")
+      .removeClass("loading--out")
+      .addClass("loading--in");
     // $("body").css("overflow", "hidden");
-    // $(".loading").removeClass("loading-out").removeClass("loading-hidden").addClass("loading-in");
+    // $(".loading").removeClass("loading--out").removeClass("loading--hidden").addClass("loading--in");
 
     setTimeout(function () {
       $(location).attr("href", newLocation);
@@ -49,22 +49,22 @@ $(document).ready(function () {
 
 //Transition In - Loading
 $(window).on("load", function () {
-  $(".loading_text").css("opacity", "0");
-  $(".loading").addClass("loading-out");
-  $("body").removeClass("noScroll");
-  $(".main").addClass("fade-in");
+  $(".loading__text").css("opacity", "0");
+  $(".loading").addClass("loading--out");
+  $("body").removeClass("body--no-scroll");
+  $(".main").addClass("main--fade-in");
 
   setTimeout(function () {
-    $(".loading").addClass("loading-hidden");
+    $(".loading").addClass("loading--hidden");
   }, 300);
 });
 
 //Orientation Mobile Screen
 function orientationScreen() {
   if (window.innerHeight < window.innerWidth) {
-    $("body").addClass("landscape");
+    $("body").addClass("body--landscape");
   } else {
-    $("body").removeClass("landscape");
+    $("body").removeClass("body--landscape");
   }
 }
 
@@ -93,9 +93,9 @@ const looper = function () {
   }
 
   if (speed != 0) {
-    $(".skewEffect img").addClass("shadow");
+    $(".skew-effect img").addClass("skew-effect__img--shadow");
   } else {
-    $(".skewEffect img").removeClass("shadow");
+    $(".skew-effect img").removeClass("skew-effect__img--shadow");
   }
 
   if ($(window).width() < 1024) {

@@ -36,20 +36,20 @@
   transition: $a_fast_transition;
   display: inline-block;
 
-  .workItem_img, .workItem_title, .workItem_type {
+  .work-item__img, .work-item__title, .work-item__type {
     transition: $a_fast_transition;
   }
 
   @include breakpoint($b_transition){
     &:hover {
 
-      .workItem_title, .workItem_type {
+      .work-item__title, .work-item__type {
         text-shadow: $e_shadow_hover;
         // transform: translate(-2px, -2px);
         transform: skewX(-10deg);
       }
 
-      .workItem_img {
+      .work-item__img {
         // transform: translate(-2px, -2px);
         transform: skewX(-3deg);
         box-shadow: $e_shadow_hover;

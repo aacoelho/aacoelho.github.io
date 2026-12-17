@@ -10,7 +10,7 @@ fb_img:
 index: 2
 title: "Montreux Jazz Festival"
 type: "Frontend Development"
-description: ​Creation of the new website of the <a class='f_textBig-link' target='_blank' href='https://www.montreuxjazzfestival.com/en/'>Montreux Jazz Festival​</a>. This website not only has the purpose to offer the latest news and line-up of this music festival, but it is also an archive of the previous editions. My role was to develop the frontend of various components, create the different page transitions, and develop other element's interactions like the page header animation and the menu transition. Project developed while working with <a class='f_textBig-link' target='_blank' href='https://superhuit.ch/en/'>Superhuit​</a>.
+description: ​Creation of the new website of the <a class='text--link' target='_blank' href='https://www.montreuxjazzfestival.com/en/'>Montreux Jazz Festival​</a>. This website not only has the purpose to offer the latest news and line-up of this music festival, but it is also an archive of the previous editions. My role was to develop the frontend of various components, create the different page transitions, and develop other element's interactions like the page header animation and the menu transition. Project developed while working with <a class='text--link' target='_blank' href='https://superhuit.ch/en/'>Superhuit​</a>.
 img: "avatar_mjf.png"
 link: "https://www.montreuxjazzfestival.com/en/"
 gallery:

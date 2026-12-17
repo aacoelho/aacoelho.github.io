@@ -30,8 +30,8 @@ title: "Project Name"
 type: "Frontend Development"
 
 # Intro paragraph. Can contain HTML, e.g. links styled like the rest of the site:
-# <a class='f_textBig-link' target='_blank' href='https://example.com'>Example</a>
-description: "Short description of the project: what it is, the goal, and your role. Project developed while working with <a class='f_textBig-link' target='_blank' href='https://example.com/'>Company Name</a>."
+# <a class='text--link' target='_blank' href='https://example.com'>Example</a>
+description: "Short description of the project: what it is, the goal, and your role. Project developed while working with <a class='text--link' target='_blank' href='https://example.com/'>Company Name</a>."
 
 # Avatar for the home page card, a file inside public/assets/
 img: "avatar_project-name.png"

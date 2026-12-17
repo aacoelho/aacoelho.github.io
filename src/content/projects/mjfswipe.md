@@ -10,7 +10,7 @@ fb_img:
 index: 0
 title: "MJF Swipe"
 type: "Frontend Development"
-description: ​Audio-visual experience to launch the 2019 Montreux Jazz Festival line-up. The project consists of a stack of cards, where each card presents an affirmation that the user has to agree or disagree with, which at the end generates a custom program according to the user's previous choices. My role was essentially to develop the cards page and the different interactions with the stack of cards, like the transition between cards, and the interactions controlled by the mouse, touch, and keyboard. Project developed while working with <a class='f_textBig-link' target='_blank' href='https://superhuit.ch/en/'>Superhuit​</a>.
+description: ​Audio-visual experience to launch the 2019 Montreux Jazz Festival line-up. The project consists of a stack of cards, where each card presents an affirmation that the user has to agree or disagree with, which at the end generates a custom program according to the user's previous choices. My role was essentially to develop the cards page and the different interactions with the stack of cards, like the transition between cards, and the interactions controlled by the mouse, touch, and keyboard. Project developed while working with <a class='text--link' target='_blank' href='https://superhuit.ch/en/'>Superhuit​</a>.
 img: "avatar_mjfswipe.png"
 gallery:
   - img: "1_mjfswipe_card.gif"

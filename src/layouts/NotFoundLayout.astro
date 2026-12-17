@@ -2,7 +2,7 @@
 /** Former _layouts/404.html */
 import "../styles/main.scss";
 import Head from "../components/Head.astro";
-import Scripts from "../components/Scripts.astro";
+import PageScripts from "../components/PageScripts.astro";
 import { site } from "../data/site";
 
 interface Props {
@@ -21,17 +21,17 @@ const { fbTitle, fbDescription } = Astro.props;
 
   <body class="body--404">
     <div class="loading">
-      <p class="loading_text f_displaySection">Loading ...</p>
+      <p class="loading__text text--display-l">Loading ...</p>
     </div>
 
     <div class="main">
-      <div class="skewEffect">
-        <section class="container container-404">
+      <div class="skew-effect">
+        <section class="container container--404">
           <slot />
         </section>
       </div>
     </div>
 
-    <Scripts />
+    <PageScripts />
   </body>
 </html>

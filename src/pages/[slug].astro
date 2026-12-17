@@ -1,8 +1,8 @@
 ---
 /** Former _layouts/post.html: one page per published project, at /<slug> */
-import Base from "../layouts/Base.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
 import GalleryItem from "../components/GalleryItem";
-import InfoGroup from "../components/InfoGroup";
+import InfoSection from "../components/InfoSection";
 import { getProjects, nextProject, projectUrl, type Project } from "../lib/projects";
 
 export async function getStaticPaths() {
@@ -22,7 +22,7 @@ const { project, next } = Astro.props;
 const p = project.data;
 ---
 
-<Base
+<BaseLayout
   title={p.title}
   tag="post"
   type={p.type}
@@ -33,26 +33,26 @@ const p = project.data;
   nextProject={next}
 >
   <div class="info">
-    <p class="info_description f_textBig" set:html={p.description} />
+    <p class="info__description text--l" set:html={p.description} />
   </div>
 
-  <div class="gallery sectionList">
+  <div class="gallery section-list">
     {p.gallery.map((item) => <GalleryItem item={item} slug={project.id} />)}
   </div>
 
-  <div class="moreInfo">
-    <InfoGroup group={p.details} />
+  <div class="more-info">
+    <InfoSection group={p.details} />
 
     {
       p.link && (
-        <div class="moreInfo_group moreInfo_group-link">
-          <a target="_blank" class="moreInfo_group moreInfo_group-link f_textNormal f_textNormal-link" href={p.link}>
+        <div class="more-info__group more-info__group--link">
+          <a target="_blank" class="more-info__group more-info__group--link text--m text--link" href={p.link}>
             Visit Website
           </a>
         </div>
       )
     }
 
-    {p.references && <InfoGroup group={p.references} />}
+    {p.references && <InfoSection group={p.references} />}
   </div>
-</Base>
+</BaseLayout>

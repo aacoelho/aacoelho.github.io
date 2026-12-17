@@ -1,7 +1,7 @@
 @include breakpoint($b_initial) {
 
   //Skew Effect
-  .skewEffect {
+  .skew-effect {
     transition: transform $d_very_slow_duration;
     will-change: transform;
     height: 100%;
@@ -9,7 +9,7 @@
     img{
       transition: $a_fast_transition;
 
-      &.shadow{
+      &.skew-effect__img--shadow{
 
         box-shadow: $e_shadow_hover;
       }

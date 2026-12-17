@@ -1,10 +1,10 @@
 @include breakpoint($b_initial) {
 
-  .landscape {
-    .landingSection {
+  .body--landscape {
+    .landing-section {
       align-content: inherit;
 
-      &_top {
+      &__top {
         width: 100%;
         transform: rotate(0deg);
         position: inherit;
@@ -13,7 +13,7 @@
     }
   }
 
-  .landingSection {
+  .landing-section {
     $margin: calc(2 * #{$d_scale_s});
     margin-bottom: calc(2 * #{$d_scale_s});
     // height: calc(100vh - calc(#{$margin} + 32px));
@@ -23,7 +23,7 @@
     flex-wrap: wrap;
     align-content: flex-end;
 
-    &_top {
+    &__top {
       transform-origin: 100% 0%;
       transform: rotate(270deg);
       //right: calc(100% - calc(#{$d_scale_s} + 10px));
@@ -34,33 +34,33 @@
     }
 
 
-    &_slogan {
+    &__slogan {
       align-self: flex-end;
     }
 
-    &_corner {
+    &__corner {
       align-self: flex-end;
       margin-left: auto;
     }
   }
 
-  .selectedWorks {
+  .selected-works {
     display: flex;
     flex-wrap: wrap;
     padding-top: calc(2 * #{$d_scale_s});
 
-    &_title {
+    &__title {
       width: 100%;
       margin-bottom: calc(2 * #{$d_scale_s});
     }
 
-    &_list {
+    &__list {
 
-      .workItem {
+      .work-item {
 
         @include work_animation;
 
-        &_title {
+        &__title {
           margin-top: calc(#{$d_scale_s}/2);
           color: $c_text_highlight;
           text-align: right;
@@ -72,10 +72,10 @@
 
 @include breakpoint($b_small_medium) {
 
-  .landingSection {
+  .landing-section {
     align-content: inherit;
 
-    &_top {
+    &__top {
       width: 100%;
       transform: rotate(0deg);
       position: inherit;
@@ -91,23 +91,23 @@
 
 @include breakpoint($b_transition) {
 
-  .landingSection {
+  .landing-section {
     $margin: calc(2 * #{$d_scale_m});
     margin-bottom: calc(2 * #{$d_scale_m});
     height: calc(100vh - #{$margin});
     width: 100%;
   }
 
-  .selectedWorks {
+  .selected-works {
     padding-top: calc(2 * #{$d_scale_m});
 
-    &_title {
+    &__title {
       margin-bottom: $d_scale_m;
     }
 
-    &_list {
+    &__list {
 
-      &_title {
+      &-title {
         margin-top: calc(#{$d_scale_m}/2);
       }
     }

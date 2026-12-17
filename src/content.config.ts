@@ -5,7 +5,7 @@ import { z } from "astro/zod";
 /** Optional text field: Jekyll front matter often has empty values (e.g. `fb_img:`). */
 const optionalText = z.string().nullish();
 
-/** A group of info items, as rendered by InfoGroup (details, references, about sections). */
+/** A group of info items, as rendered by InfoSection (details, references, about sections). */
 export const infoGroup = z.object({
   tag: z.string(),
   title: optionalText,
