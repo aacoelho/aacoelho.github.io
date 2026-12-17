@@ -28,7 +28,7 @@
     "pixelmatch": "^8.0.0",
     "playwright": "^1.65.1",
     "pngjs": "^7.0.0",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "typescript": "^6.0.3"
   }
 }
