@@ -1,15 +1,15 @@
 ---
 /** Former index.md + _layouts/home.html */
-import Base from "../layouts/Base.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
 import Arrow from "../components/Arrow";
-import ProjectAvatar from "../components/ProjectAvatar";
+import ProjectCard from "../components/ProjectCard";
 import { site } from "../data/site";
 import { getProjects, projectUrl } from "../lib/projects";
 
 const projects = await getProjects();
 ---
 
-<Base
+<BaseLayout
   title="Home"
   tag="home"
   isHome
@@ -18,32 +18,32 @@ const projects = await getProjects();
   fbDescription="Frontend crafted with design focus"
   fbImg="fb_img.png"
 >
-  <div class="landingSection">
-    <div class="landingSection_top">
-      <h1 class="landingSection_top_title f_displayExtra">Ângela</h1>
-      <h1 class="landingSection_top_title f_displayExtra">Coelho</h1>
+  <div class="landing-section">
+    <div class="landing-section__top">
+      <h1 class="landing-section__title text--display-xl">Ângela</h1>
+      <h1 class="landing-section__title text--display-xl">Coelho</h1>
     </div>
 
-    <p class="landingSection_slogan f_textExtra">
+    <p class="landing-section__slogan text--xl">
       {site.description}
     </p>
 
-    <div class="landingSection_corner">
+    <div class="landing-section__corner">
       <Arrow />
     </div>
   </div>
 
   {
     projects.length > 0 && (
-      <div class="selectedWorks">
-        <h2 class="selectedWorks_title f_displaySection">Selected projects:</h2>
+      <div class="selected-works">
+        <h2 class="selected-works__title text--display-l">Selected projects:</h2>
 
-        <div class="selectedWorks_list sectionList">
+        <div class="selected-works__list section-list">
           {projects.map((p) => (
-            <ProjectAvatar url={projectUrl(p)} title={p.data.title} img={p.data.img} type={p.data.type} />
+            <ProjectCard url={projectUrl(p)} title={p.data.title} img={p.data.img} type={p.data.type} />
           ))}
         </div>
       </div>
     )
   }
-</Base>
+</BaseLayout>

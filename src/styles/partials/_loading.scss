@@ -17,7 +17,7 @@
   animation-fill-mode: both;
   animation-timing-function: ease-in-out;
 
-  &_text {
+  &__text {
     color: $c_text_light;
     //opacity: 0;
     // transition: $a_fast_transition;
@@ -30,7 +30,7 @@
     animation-timing-function: ease-in-out;
   }
 
-  &.loading-in
+  &.loading--in
   {
     animation-name: transition_in;
   }
@@ -41,13 +41,13 @@
   //   opacity: 1;
   // }
 
-  &.loading-hidden
+  &.loading--hidden
   {
     visibility: hidden;
     opacity: 0;
   }
 
-  &.loading-out
+  &.loading--out
   {
     animation-name: transition_out;
 
@@ -89,12 +89,12 @@
 
 
 //Body before and after Loading
-.fade-in{
+.main--fade-in{
   // transition: opacity $d_slow_duration ease-in-out;
   opacity: 1 !important;
 }
 
-.fade-out{
+.main--fade-out{
   // transition: opacity $d_slow_duration ease-in-out;
   opacity: 0 !important;
 }

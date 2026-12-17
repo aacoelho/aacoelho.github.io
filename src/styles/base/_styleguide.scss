@@ -41,12 +41,12 @@ body {
   padding: 0px;
 }
 
-.noScroll {
+.body--no-scroll {
   overflow: hidden;
   //max-height: 100vh;
 }
 
-// .noScroll {
+// .body--no-scroll {
 //    position: fixed;
 //    overflow-y: scroll;
 // }
@@ -65,14 +65,13 @@ body {
   /* Container */
   .container {
 
-    &_head {
+    &__head {
       margin-top: $d_scale_s;
       margin-bottom: $d_scale_s;
+    }
 
-      &_title {
-        color: $c_text_highlight;
-      }
-
+    &__title {
+      color: $c_text_highlight;
     }
   }
 
@@ -89,34 +88,34 @@ body {
     justify-content: space-between;
     align-items: flex-start;
 
-    &_image {
+    &__image {
       margin-top: calc(2* #{$d_scale_s});
       width: 100%;
     }
   }
 
   /* Link List - Nav/Footer */
-  .linkList {
+  .link-list {
     padding: 0px;
 
-    li {
+    &__item {
       display: inline-block;
       list-style: none;
       margin-bottom: calc(#{$d_scale_s}/2);
 
-      & + li:before {
+      & + &:before {
         content: "/";
       }
     }
   }
 
   /* Arrow */
-  .arrowSvg {
+  .arrow {
     height: 70px;
     //cursor: pointer;
     cursor: url("/assets/cursor_pointer.png"), pointer;
 
-    &_polygon {
+    &__polygon {
       fill: $c_text_highlight;
     }
   }
@@ -140,7 +139,7 @@ body {
   /* Info Top Page */
   .info {
 
-    &_description, &_image {
+    &__description, &__image {
       margin: 0px;
       //width: calc(50% - calc(#{$d_scale_s}/2));
       width: calc(50% - 10px);
@@ -158,7 +157,7 @@ body {
   /* Container */
   .container {
 
-    &_head {
+    &__head {
       margin-top: 0px;
       margin-bottom: $d_scale_m;
 
@@ -169,22 +168,22 @@ body {
   .info {
     margin-bottom: calc(2* #{$d_scale_m});
 
-    &_description, &_image {
+    &__description, &__image {
       //width: calc(50% - calc(#{$d_scale_m}/2));
       width: calc(50% - 25px);
     }
   }
 
   /* Link List - Nav/Footer */
-  .linkList {
+  .link-list {
 
-    li {
+    &__item {
       margin-bottom: 0px;
     }
   }
 
   /* Arrow */
-  .arrowSvg {
+  .arrow {
     height: 105px;
     transition: $a_fast_transition;
 

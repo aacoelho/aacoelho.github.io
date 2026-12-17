@@ -19,8 +19,16 @@ const WIDTHS = [375, 768, 1280, 1920];
 
 async function shoot(page, url) {
   await page.goto(url, { waitUntil: "load", timeout: 120_000 });
-  // Wait for the loader to finish (main.js adds .fade-in to .main after window load)
-  await page.waitForFunction(() => document.querySelector(".main")?.classList.contains("fade-in"), null, { timeout: 60_000 });
+  // Wait for the loader to finish (main.js adds .main--fade-in to .main after window load;
+  // older builds used .fade-in, accepted so the script can compare against them too)
+  await page.waitForFunction(
+    () => {
+      const main = document.querySelector(".main");
+      return main?.classList.contains("main--fade-in") || main?.classList.contains("fade-in");
+    },
+    null,
+    { timeout: 60_000 },
+  );
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(1200); // .main opacity transition (0.6s) + loader fade
   return PNG.sync.read(

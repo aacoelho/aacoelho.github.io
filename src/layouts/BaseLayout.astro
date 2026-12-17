@@ -2,15 +2,15 @@
 /** Former _layouts/default.html */
 import "../styles/main.scss";
 import Head from "../components/Head.astro";
-import Scripts from "../components/Scripts.astro";
+import PageScripts from "../components/PageScripts.astro";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import { site } from "../data/site";
 
 interface Props {
-  /** Page title (shown in .container_head, used for the active nav link) */
+  /** Page title (shown in .container__head, used for the active nav link) */
   title: string;
-  /** Used for the `container-{tag}` class */
+  /** Used for the `container--{tag}` modifier */
   tag: string;
   /** Project type shown under the title */
   type?: string | null;
@@ -31,21 +31,21 @@ const { title, tag, type, isHome = false, path, fbTitle, fbDescription, fbImg, n
     <Head path={path} fbTitle={fbTitle} fbDescription={fbDescription} ogImage={`/assets/${fbImg ?? ""}`} />
   </head>
 
-  <body class="noScroll">
+  <body class="body--no-scroll">
     <div class="loading">
-      <p class="loading_text f_displaySection">Loading ...</p>
+      <p class="loading__text text--display-l">Loading ...</p>
     </div>
 
     <div class="main">
-      <div class="skewEffect">
+      <div class="skew-effect">
         <Header pageTitle={title} />
 
-        <section class={`container container-${tag} section-skew`}>
+        <section class={`container container--${tag}`}>
           {
             !isHome && (
-              <div class="container_head">
-                <h1 class="container_head_title f_displaySection">{title}</h1>
-                {type && <p class="container_head_type f_textExtra" set:html={type} />}
+              <div class="container__head">
+                <h1 class="container__title text--display-l">{title}</h1>
+                {type && <p class="container__type text--xl" set:html={type} />}
               </div>
             )
           }
@@ -57,6 +57,6 @@ const { title, tag, type, isHome = false, path, fbTitle, fbDescription, fbImg, n
       </div>
     </div>
 
-    <Scripts />
+    <PageScripts />
   </body>
 </html>

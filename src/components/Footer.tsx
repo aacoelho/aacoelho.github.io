@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import Arrow from "./Arrow";
-import Social from "./Social";
+import SocialLink from "./SocialLink";
 import { site, social } from "../data/site";
 
 type Props = {
@@ -8,33 +8,33 @@ type Props = {
   nextProject?: { title: string; url: string };
 };
 
-/** Former _includes/footer.html (the stylesheet/script tags live in Base.astro) */
+/** Former _includes/footer.html (the stylesheet/script tags live in BaseLayout.astro) */
 export default function Footer({ nextProject }: Props) {
   return (
-    <footer className="footer section-skew">
-      <div className="footer_action">
-        <h2 className="footer_action_title f_displaySection">{nextProject ? "See next project:" : "Contact me:"}</h2>{" "}
+    <footer className="footer">
+      <div className="footer__action">
+        <h2 className="footer__title text--display-l">{nextProject ? "See next project:" : "Contact me:"}</h2>{" "}
         {nextProject ? (
-          <a href={nextProject.url} className="footer_action_link link_transition f_displaySection f_displaySection-link">
+          <a href={nextProject.url} className="footer__link js-transition-link text--display-l text--link">
             {nextProject.title}
           </a>
         ) : (
           <>
-            <a href={`mailto:${site.email}?subject=feedback`} className="footer_action_link f_displaySection f_displaySection-link">
+            <a href={`mailto:${site.email}?subject=feedback`} className="footer__link text--display-l text--link">
               {site.email}
             </a>{" "}
-            <ul className="footer_action_social linkList">
+            <ul className="footer__social link-list">
               {social.map((s) => (
                 <Fragment key={s.url}>
                   {" "}
-                  <Social name={s.name} url={s.url} />{" "}
+                  <SocialLink name={s.name} url={s.url} />{" "}
                 </Fragment>
               ))}
             </ul>
           </>
         )}
       </div>{" "}
-      <div className="footer_arrow">
+      <div className="footer__arrow">
         <Arrow />
       </div>
     </footer>

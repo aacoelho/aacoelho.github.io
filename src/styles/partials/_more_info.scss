@@ -1,122 +1,114 @@
 @include breakpoint($b_initial) {
-  .moreInfo {
+  .more-info {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
 
-    &_group {
+    &__group {
       width: 100%;
       margin-bottom: calc(2 * #{$d_scale_s});
       height: fit-content;
     }
 
-    &_group-tools,
-    &_group-details {
-      .moreInfo_item {
-        &_list {
-          li {
-            &:before {
-              content: "—";
-            }
-          }
+    &__group--tools,
+    &__group--details {
+      .more-info__line {
+        &:before {
+          content: "—";
         }
       }
     }
 
-    &_group-references {
-      .moreInfo_item {
-        &_list {
-          width: 100%;
-          flex: auto;
-        }
+    &__group--references {
+      .more-info__list {
+        width: 100%;
+        flex: auto;
+      }
 
-        &_link {
-          margin-top: calc(#{$d_scale_s}/ 2);
-        }
+      .more-info__link {
+        margin-top: calc(#{$d_scale_s}/ 2);
       }
     }
 
-    &_group-website {
-      .moreInfo_item {
+    &__group--website {
+      .more-info__item {
         margin-top: 0px;
       }
     }
 
-    &_item {
+    &__item {
       display: flex;
       margin-top: $d_scale_s;
       flex-wrap: wrap;
       justify-content: space-between;
+    }
 
-      &_subtitle {
-        width: 100%;
-      }
+    &__subtitle {
+      width: 100%;
+    }
 
-      &_list {
-        padding: 0px;
-        width: 100%;
+    &__list {
+      padding: 0px;
+      width: 100%;
+    }
 
-        li {
-          list-style: none;
-        }
-      }
+    &__line {
+      list-style: none;
     }
   }
 }
 
 @include breakpoint($b_medium) {
-  .moreInfo {
-    &_group {
+  .more-info {
+    &__group {
       //width: calc(50% - calc(#{$d_scale_s}/2));
       width: calc(50% - 10px);
     }
 
-    &_group-events {
+    &__group--events {
       order: 1;
     }
 
-    &_group-link {
+    &__group--link {
       order: 2;
     }
 
-    &_group-awards {
+    &__group--awards {
       order: 3;
       margin-right: 50%;
     }
 
-    &_group-website {
+    &__group--website {
       order: 4;
     }
   }
 }
 
 @include breakpoint($b_transition) {
-  .moreInfo {
-    &_group {
+  .more-info {
+    &__group {
       //width: calc(50% - calc(#{$d_scale_m}/2));
       width: calc(50% - 25px);
       margin-bottom: $d_scale_m;
     }
 
-    &_group-references {
-      .moreInfo_item {
-        &_link {
-          margin-top: calc(#{$d_scale_m}/ 4);
-        }
+    &__group--references {
+      .more-info__link {
+        margin-top: calc(#{$d_scale_m}/ 4);
       }
     }
 
-    &_item {
+    &__item {
       margin-top: calc(#{$d_scale_m}/ 2);
+    }
 
-      &_subtitle {
-        flex: 1;
-        margin-right: $d_scale_m;
-      }
+    &__subtitle {
+      flex: 1;
+      margin-right: $d_scale_m;
+    }
 
-      &_list {
-        flex: 3;
-      }
+    &__list {
+      flex: 3;
     }
   }
 }

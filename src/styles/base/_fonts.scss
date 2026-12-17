@@ -67,116 +67,111 @@ $f_bold: 700;
     cursor: url("/assets/cursor_pointer.png"), pointer;
   }
 
-  .f_displayExtra{
+  .text--display-xl{
     @include f_display;
     font-size: 3.5rem; //80px
     color: $c_text_highlight;
   }
 
-  .f_displaySection{
+  .text--display-l{
     @include f_display;
     font-size: 1.375rem; //22px
     color: $c_text_dark;
-
-    &-link{
-      @include f_link;
-      font-size: 1.5rem; //24px
-    }
   }
 
-  .f_displayGroup{
+  // Link inside a large display heading (was .f_displaySection-link)
+  .text--display-l.text--link{
+    @include f_link;
+    font-size: 1.5rem; //24px
+  }
+
+  .text--display-m{
     @include f_display;
     font-size: 1rem; //16px
     color: $c_text_dark;
   }
 
-  .f_displayItem{
+  .text--display-s{
     @include f_display;
     font-size: 0.875rem; //14px
     color: $c_text_highlight;
   }
 
-  .f_textExtra{
+  .text--xl{
     @include f_text ($f_medium);
     font-size: 1.125rem; //18px
     color: $c_text_dark;
   }
 
-  .f_textBig{
+  .text--l{
     @include f_text;
     font-size: 1rem; //16px
     color: $c_text_dark;
-
-    &-link{
-      @include f_link;
-    }
   }
 
-  .f_textNormal{
+  .text--m{
     @include f_text;
     font-size: 1rem; //16px
     color: $c_text_dark;
-
-    &-link{
-      @include f_link;
-    }
   }
 
-  .f_textSmall{
+  // Inline link style (was .f_textBig-link / .f_textNormal-link).
+  // Must come after .text--l and .text--m so it wins when combined with them.
+  .text--link{
+    @include f_link;
+  }
+
+  .text--s{
     @include f_text;
     font-size: 0.75rem; //12px
     color: $c_text_dark;
   }
 
-  .f_nav{
+  .text--nav{
     @include f_text;
     font-size: 0.75rem; //12px
     text-transform: uppercase;
     letter-spacing: 1px;
     color: $c_nav_text;
     @include f_link_animation;
+  }
 
-    &-active{
-      color: $c_nav_text_active;
-      text-decoration: underline !important;
-    }
+  .nav__link--active{
+    color: $c_nav_text_active;
+    text-decoration: underline !important;
   }
 }
 
 @include breakpoint($b_small_medium){
-  .f_displayExtra{
+  .text--display-xl{
     font-size: 5rem; //80px
   }
 }
 
 @include breakpoint($b_transition){
 
-  .f_displayExtra{
+  .text--display-xl{
     font-size: 8.875rem; //142px
   }
 
-  .f_displaySection{
+  .text--display-l{
     font-size: 2.875rem; //46px
-
-    &-link{
-      font-size: 3rem; //48px
-    }
   }
 
-  .f_displayGroup{
+  .text--display-l.text--link{
+    font-size: 3rem; //48px
+  }
+
+  .text--display-m{
     font-size: 1.375rem; //22px
   }
 
-  .f_textExtra{
+  .text--xl{
     font-size: 1.5rem; //24px
     color: $c_text_dark;
   }
 
-  // .f_textBig{
-  //   font-size: 1.25rem; //20px
-  // }
-
-  .f_nav{
+  .text--nav{
 
     &:hover{
       color: $c_nav_text_hover;
@@ -188,7 +183,7 @@ $f_bold: 700;
 
 @include breakpoint($b_large){
 
-  .f_textBig{
+  .text--l{
     font-size: 1.25rem; //20px
   }
 

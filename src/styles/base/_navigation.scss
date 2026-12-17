@@ -1,6 +1,6 @@
 @include breakpoint($b_initial) {
 
-  .menu {
+  .nav {
     display: flex;
     right: 0px;
     top: 0px;
@@ -8,7 +8,7 @@
     // right: $d_scale_s;
     // top: $d_scale_s;
 
-    &_list {
+    &__list {
       margin-left: auto;
     }
   }
@@ -16,7 +16,7 @@
 
 @include breakpoint($b_transition) {
 
-  .menu {
+  .nav {
     display: inline-block;
     position: absolute;
     // right: $d_scale_m;
