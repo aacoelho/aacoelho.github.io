@@ -15,8 +15,8 @@
     "visual-diff": "node scripts/visual-diff.mjs"
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.9",
-    "astro": "^7.4.13",
+    "@astrojs/react": "^7.1.10",
+    "astro": "^7.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
